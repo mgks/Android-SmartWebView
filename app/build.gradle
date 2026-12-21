@@ -84,7 +84,7 @@ dependencies {
 
 	// Google Play Services
 	implementation 'com.google.android.gms:play-services-auth:22.0.0'
-	implementation 'com.google.android.gms:play-services-ads:25.5.0'
+	implementation 'com.google.android.gms:play-services-ads:25.6.0'
 	implementation 'com.google.android.gms:play-services-location:21.4.0'
 
 	// AndroidX & Material UI
